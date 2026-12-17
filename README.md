@@ -17,7 +17,7 @@ Static website for **Maara e Pack**, a premium rigid & custom boxes manufacturer
 2. Hero – "Premium Rigid & Custom Boxes Manufacturer" with WhatsApp / call buttons
 3. About
 4. Products – gift, jewellery, sweet & luxury, perfume & e-boxes, food grade, mono cartons & corrugated, custom design
-5. Company details – name, Facebook category, address, phone, WhatsApp, email, GST note
+5. Company details – name, Facebook category, factory address, phone, WhatsApp, email, GST details
 6. Gallery – Facebook cover, post and logos, link to the Facebook page
 7. Location – address with Google Maps embed and link
 8. Contact – call, WhatsApp, email, address
@@ -31,7 +31,8 @@ All details are taken from the public Facebook page <https://www.facebook.com/ma
 - **WhatsApp:** +91 94891 78867 (Facebook contact info)
 - **Email:** velfineartsmarketing@gmail.com (printed on a Facebook post poster)
 - **Also listed on the cover photo:** 79427 88370
-- **GSTIN:** No GST registration under the name "Maara e Pack" was found in public GST directories, so no GSTIN is shown.
+- **GSTIN:** 33ANRPV1252F1ZV — trade name Shri Vel Fine Arts, legal name Veluthai, proprietorship, active, registered 1 Jul 2017 (confirmed by the owner).
+- **GST registered address:** 2/838, Muthuramalingam Nagar, Naranapuram Road, Sivakasi, Virudhunagar, Tamil Nadu – 626 189 (from the GST record).
 
 No official Instagram profile could be verified, so none is linked.
 

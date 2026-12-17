@@ -128,3 +128,7 @@ a.contact-card:hover{background:rgba(255,255,255,.18)}
   .hero-actions .btn{width:100%;justify-content:center}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+/* GST details */
+.gstin{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:.06em;color:var(--red-dark)}
+.badge-ok{display:inline-block;background:#e4f4e9;color:var(--green);font-weight:600;font-size:.85rem;padding:.1rem .6rem;border-radius:999px}
